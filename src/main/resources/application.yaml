@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: jackson-test
+
+  jackson:
+    serialization:
+      indent-output: true
